@@ -18,3 +18,10 @@ Mở `http://localhost:8080`.
 4. Lưu và chờ GitHub tạo đường dẫn.
 
 Không cần build, không phụ thuộc framework hoặc CDN.
+
+
+## Bản 2.2 — sửa font tiếng Việt
+- Loại bỏ phụ thuộc vào font Noto cài cục bộ.
+- Dùng bộ font hệ thống hỗ trợ đầy đủ tiếng Việt.
+- Chuẩn hóa toàn bộ HTML về UTF-8 NFC.
+- Khóa ngắt từ cho tên riêng, menu và tiêu đề.
